@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geometry Dash: Level Select</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="hud">
+            <div class="bar-container">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+
+        <div id="main-menu">
+            <h1 class="logo">GEOMETRY DASH</h1>
+            <div class="level-select">
+                <button class="lvl-btn" onclick="startGame(0)">
+                    <span class="lvl-name">STEREO MADNESS</span>
+                    <span class="lvl-diff">EASY</span>
+                </button>
+                <button class="lvl-btn" onclick="startGame(1)">
+                    <span class="lvl-name">BACK ON TRACK</span>
+                    <span class="lvl-diff">NORMAL</span>
+                </button>
+                <button class="lvl-btn" onclick="startGame(2)">
+                    <span class="lvl-name">POLARGEIST</span>
+                    <span class="lvl-diff">HARD</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="crash-screen" style="display: none;">
+            <h2 style="color: white; font-size: 40px; text-shadow: 2px 2px black;">CRASHED</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
